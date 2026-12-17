@@ -1,0 +1,14 @@
+sources:
+  - name: landing
+    database: workspace
+    schema: l1_landing
+
+    tables:
+      - name: customers
+        identifier: customers
+      - name: employees
+        identifier: employees
+      - name: orders
+        identifier: orders
+      - name: orderitems
+        identifier: orderitems
